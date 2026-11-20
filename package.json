@@ -1,0 +1,13 @@
+{
+  "name": "shipment-pod-thumbnails",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node src/thumbnail_service.ts",
+    "test": "node src/thumbnail_service.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "zod": "^3.23.8" },
+  "devDependencies": { "typescript": "^5.6.3", "@types/node": "^22.0.0" }
+}
